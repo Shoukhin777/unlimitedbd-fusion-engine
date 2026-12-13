@@ -1,0 +1,18 @@
+# UnlimitedBD Fusion Engine
+
+> Generate a bounded original Fusion title composition from text, color and normalized opacity, with a callable adapter for a dedicated empty Fusion composition.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Title text, normalized RGB and size, bounded frame count and fade length.
+
+Outputs: Keyframe envelope and Fusion node adapter creating a TextPlus connected to an existing MediaOut in an otherwise empty composition.
+
+Limits: No arbitrary node/script injection, third-party effects or edit of an existing graph. Only use a newly created isolated composition supplied by the operator. Static title node creation and opacity envelope calculation are separate: no claim the envelope is applied to live Fusion. Node names and parameters require installed-version verification.

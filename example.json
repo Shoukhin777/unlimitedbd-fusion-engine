@@ -1,0 +1,11 @@
+{
+  "title": "Cinematic demo",
+  "rgb": [
+    0.2,
+    0.6,
+    0.9
+  ],
+  "size": 0.1,
+  "frames": 72,
+  "fade_frames": 12
+}

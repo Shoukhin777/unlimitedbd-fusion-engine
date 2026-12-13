@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-fusion-engine",
+  "title": "UnlimitedBD Fusion Engine",
+  "summary": "Generate a bounded original Fusion title composition from text, color and normalized opacity, with a callable adapter for a dedicated empty Fusion composition.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Title text, normalized RGB and size, bounded frame count and fade length.",
+    "outputs": "Keyframe envelope and Fusion node adapter creating a TextPlus connected to an existing MediaOut in an otherwise empty composition.",
+    "limitations": "No arbitrary node/script injection, third-party effects or edit of an existing graph. Only use a newly created isolated composition supplied by the operator. Static title node creation and opacity envelope calculation are separate: no claim the envelope is applied to live Fusion. Node names and parameters require installed-version verification."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "fusion",
+    "davinci-resolve",
+    "motion-graphics",
+    "titles",
+    "compositing",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Fusion",
+    "#DavinciResolve",
+    "#MotionGraphics",
+    "#Titles",
+    "#Compositing",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Generate a bounded original Fusion title composition from text, color and normalized opacity, with a callable adapter for a dedicated empty Fusion composition. Inputs: Title text, normalized RGB and size, bounded frame count and fade length. Outputs: Keyframe envelope and Fusion node adapter creating a TextPlus connected to an existing MediaOut in an otherwise empty composition. Limits: No arbitrary node/script injection, third-party effects or edit of an existing graph. Only use a newly created isolated composition supplied by the operator. Static title node creation and opacity envelope calculation are separate: no claim the envelope is applied to live Fusion. Node names and parameters require installed-version verification.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
